@@ -111,6 +111,8 @@ p { margin: 0 0 1rem; }
 .publication-list a:hover { color: var(--accent); }
 .publication-list span { color: var(--muted); font-size: .85rem; }
 .publication-list .year { padding-top: .06rem; font-size: .78rem; font-weight: 700; }
+.publication-authors { margin: .35rem 0 .25rem; color: var(--muted); font-size: .85rem; line-height: 1.65; }
+.publication-authors .author-self { color: var(--accent); font-weight: 700; text-decoration: underline; text-underline-offset: .18em; white-space: nowrap; }
 
 .timeline { display: flex; flex-direction: column; }
 .timeline > div { display: grid; grid-template-columns: 125px 1fr; gap: 1rem; padding: .75rem 0; border-bottom: 1px dotted #d7dce2; }
