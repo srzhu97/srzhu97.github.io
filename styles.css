@@ -139,3 +139,54 @@ footer a { text-decoration: none; }
   #education p { width: 100%; }
   footer { flex-direction: column; gap: .5rem; }
 }
+
+/* Blog: home-page list */
+.blog-list { margin: 0; padding: 0; list-style: none; }
+.blog-list li { display: grid; grid-template-columns: 105px 1fr; gap: 1rem; padding: .5rem 0; line-height: 1.45; }
+.blog-list time { color: var(--muted); font-variant-numeric: tabular-nums; }
+.blog-list a { color: var(--ink); text-decoration: none; }
+.blog-list a:hover { color: var(--accent); }
+.blog-list p { margin: .35rem 0 0; color: var(--muted); font-size: .9rem; line-height: 1.55; }
+
+/* Blog: post page */
+.post-page { --on: #00897b; --off: #b4541a; --noise: #8a93a0; --seq3: #3a5bc7; --fg: var(--ink); --bg: var(--background); --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.post-shell { width: min(calc(100% - 3rem), 760px); margin: 0 auto; padding: 3rem 0; }
+.post-nav { display: flex; gap: .55rem; margin-bottom: 2.4rem; color: var(--muted); font-size: .85rem; font-weight: 650; }
+.post-nav a { text-decoration: none; }
+.post-header h1 { margin: 0 0 .9rem; font-family: Georgia, serif; font-size: 2.15rem; line-height: 1.2; letter-spacing: -.025em; }
+.post-meta { margin-bottom: 2.4rem; color: var(--muted); font-size: .9rem; }
+.post-meta a { color: inherit; text-decoration: none; }
+.post { padding-bottom: 3rem; margin-bottom: 2rem; border-bottom: 1px solid var(--line); }
+.post h2 { margin: 2.8rem 0 1rem; font-size: 1.5rem; }
+.post p, .post li { font-size: 1.03rem; line-height: 1.72; }
+.post ul, .post ol { margin: 0 0 1rem; padding-left: 1.35rem; }
+.post li { margin-bottom: .5rem; }
+.post code { padding: .08em .32em; border-radius: 4px; background: #eceff3; font-family: var(--font-mono); font-size: .86em; }
+.post .table-wrap { margin: 0 0 1.25rem; overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.post table { width: 100%; border-collapse: collapse; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.post th, .post td { padding: .55rem .8rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.post tbody tr:last-child td { border-bottom: 0; }
+.post thead th { background: var(--background); color: var(--muted); font-size: .82rem; font-weight: 600; }
+.post td.num, .post th.num { text-align: right; white-space: nowrap; }
+.post td.hl { font-weight: 700; }
+.post figure { margin: 0 0 1.25rem; }
+.post .chart { padding: 12px; overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.post .chart svg { display: block; width: 100%; min-width: 520px; height: auto; }
+.post .chart-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 6px 4px; color: var(--muted); font-size: .82rem; }
+.post .chart-legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 3px; vertical-align: -1px; }
+.post svg .axis-label { fill: var(--muted); font-family: var(--font-mono); font-size: 12px; }
+.post svg .grid { stroke: var(--line); stroke-width: 1; }
+.post svg .dlabel { fill: var(--ink); font-size: 12px; }
+.post .caption { margin: .55rem 0 1.25rem; color: var(--muted); font-size: .82rem; line-height: 1.5; }
+.post mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+.post .cite-text { margin: 0 0 1rem; padding: .8rem 1rem; border-left: 3px solid var(--accent-soft); background: var(--surface); font-size: .95rem; line-height: 1.6; overflow-wrap: anywhere; }
+.post .cite-bibtex { margin: 0 0 1rem; padding: .9rem 1rem; overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); font-size: .82rem; line-height: 1.55; }
+.post .cite-bibtex code { padding: 0; background: none; font-size: inherit; }
+.post .references { font-size: .9rem; }
+.post .references li { font-size: .9rem; line-height: 1.55; }
+
+@media (max-width: 520px) {
+  .blog-list li { grid-template-columns: 1fr; gap: 0; }
+  .post-shell { width: min(calc(100% - 2rem), 760px); padding: 2rem 0; }
+  .post-header h1 { font-size: 1.7rem; }
+}
