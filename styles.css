@@ -6,7 +6,7 @@
   --line: rgba(45, 101, 91, .12);
   --accent: #187d72;
   --accent-soft: #e1f3ee;
-  --max-width: 1040px;
+  --max-width: 920px;
 }
 
 * { box-sizing: border-box; }
@@ -37,12 +37,14 @@ a:hover { color: #095b55; }
   width: min(calc(100% - 3rem), var(--max-width));
   margin: 0 auto;
   padding: 4.5rem 0 3rem;
-  display: grid;
-  grid-template-columns: 230px minmax(0, 1fr);
-  gap: 5rem;
 }
 
-.profile { position: sticky; top: 3rem; align-self: start; text-align: center; }
+.profile {
+  padding-bottom: 3.6rem;
+  margin-bottom: 3.6rem;
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+}
 .portrait {
   width: 152px;
   height: 152px;
@@ -55,7 +57,7 @@ a:hover { color: #095b55; }
 }
 .profile h1 { margin: 0; font-family: Georgia, serif; font-size: 2rem; letter-spacing: -.025em; }
 .role { margin: .3rem 0 1rem; color: var(--muted); font-size: .94rem; line-height: 1.45; }
-.focus { color: var(--muted); font-size: .78rem; line-height: 1.55; text-transform: uppercase; letter-spacing: .07em; }
+.focus { max-width: 620px; margin-left: auto; margin-right: auto; color: var(--muted); font-size: .78rem; line-height: 1.55; text-transform: uppercase; letter-spacing: .07em; }
 .profile-links { margin-top: 1.4rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem .9rem; }
 .profile-links a { font-size: .85rem; font-weight: 650; text-decoration: none; }
 .location { margin-top: 1.5rem; color: #89908d; font-size: .78rem; }
@@ -132,8 +134,8 @@ footer { display: flex; justify-content: space-between; color: var(--muted); fon
 footer a { text-decoration: none; }
 
 @media (max-width: 800px) {
-  .page { padding-top: 2.5rem; grid-template-columns: 1fr; gap: 3rem; }
-  .profile { position: static; }
+  .page { padding-top: 2.5rem; }
+  .profile { padding-bottom: 2.8rem; margin-bottom: 2.8rem; }
   .portrait { width: 132px; height: 132px; }
   .profile .focus { max-width: 420px; margin-left: auto; margin-right: auto; }
 }
