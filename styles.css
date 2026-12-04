@@ -1,11 +1,11 @@
 :root {
-  --background: #f3f7f6;
-  --surface: rgba(255, 255, 255, .88);
+  --background: #f8fbfa;
+  --surface: rgba(255, 255, 255, .93);
   --ink: #18312e;
   --muted: #687875;
-  --line: rgba(37, 78, 72, .16);
-  --accent: #117a72;
-  --accent-soft: #d6eeea;
+  --line: rgba(45, 101, 91, .12);
+  --accent: #187d72;
+  --accent-soft: #e1f3ee;
   --max-width: 1040px;
 }
 
@@ -15,10 +15,10 @@ body {
   margin: 0;
   background-color: var(--background);
   background-image:
-    radial-gradient(ellipse at 12% -8%, rgba(92, 193, 224, .26), transparent 30rem),
-    radial-gradient(ellipse at 96% 34%, rgba(111, 176, 167, .17), transparent 32rem),
-    radial-gradient(circle at 1px 1px, rgba(28, 79, 73, .13) .8px, transparent 1px),
-    repeating-linear-gradient(to bottom, transparent 0, transparent 319px, rgba(28, 79, 73, .055) 320px);
+    radial-gradient(ellipse at 12% -8%, rgba(102, 211, 211, .12), transparent 31rem),
+    radial-gradient(ellipse at 96% 34%, rgba(133, 211, 176, .105), transparent 33rem),
+    radial-gradient(circle at 1px 1px, rgba(42, 99, 89, .075) .75px, transparent 1px),
+    repeating-linear-gradient(to bottom, transparent 0, transparent 319px, rgba(42, 99, 89, .035) 320px);
   background-size: auto, auto, 18px 18px, 100% 320px;
   background-attachment: fixed;
   color: var(--ink);
