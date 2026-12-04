@@ -11,7 +11,7 @@
   <meta property="og:title" content="In async RL, the rollout–training balance can quietly change what your model trains on">
   <meta property="og:description" content="With a staleness cap, whether the trainer waits for rollouts or rollouts wait for the trainer decides which tasks reach training. Long, hard tasks are dropped first, and the training reward goes up without the model getting better.">
   <meta property="og:url" content="https://sirzhu.com/blog/rollout-training-balance/">
-  <meta property="article:published_time" content="2026-12-02">
+  <meta property="article:published_time" content="2026-11-04">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="In async RL, the rollout–training balance can quietly change what your model trains on">
   <meta name="twitter:description" content="With a staleness cap, whether the trainer waits for rollouts or rollouts wait for the trainer decides which tasks reach training. Long, hard tasks are dropped first, and the training reward goes up without the model getting better.">
@@ -30,7 +30,7 @@
       <article class="post">
         <header class="post-header">
           <h1>In async RL, the rollout–training balance can quietly change what your model trains on</h1>
-          <p class="post-meta"><a href="/">Sirou Zhu</a> · <time datetime="2026-12-02">December 2, 2026</time></p>
+          <p class="post-meta"><a href="/">Sirou Zhu</a> · <time datetime="2026-11-04">November 4, 2026</time></p>
         </header>
 <p>Rollout throughput affects more than how long a run takes. In asynchronous RL it also sets the balance between how fast rollouts are produced and how fast the trainer consumes them: whether the trainer waits for data, or data waits for the trainer. With a staleness filter, that balance quietly changes which data reaches the trainer, and through that, the training performance you see.</p>
   <p><b>When rollouts wait for the trainer, a staleness cap drops far more of the long, hard tasks, and the training reward goes up without the model getting better.</b></p>
@@ -220,13 +220,13 @@
   </ol>
   <h2 id="citation">Citation</h2>
   <p>Please cite this post as:</p>
-  <blockquote class="cite-text">Zhu, Sirou. "In async RL, the rollout–training balance can quietly change what your model trains on." sirzhu.com, December 2026. <a href="https://sirzhu.com/blog/rollout-training-balance/">https://sirzhu.com/blog/rollout-training-balance/</a></blockquote>
+  <blockquote class="cite-text">Zhu, Sirou. "In async RL, the rollout–training balance can quietly change what your model trains on." sirzhu.com, November 2026. <a href="https://sirzhu.com/blog/rollout-training-balance/">https://sirzhu.com/blog/rollout-training-balance/</a></blockquote>
   <p>Or use the BibTeX entry:</p>
   <pre class="cite-bibtex"><code>@misc{zhu2026rolloutbalance,
   author       = {Zhu, Sirou},
   title        = {In async {RL}, the rollout--training balance can quietly change what your model trains on},
   year         = {2026},
-  month        = dec,
+  month        = nov,
   howpublished = {\url{https://sirzhu.com/blog/rollout-training-balance/}}
 }</code></pre>
 
