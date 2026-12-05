@@ -81,14 +81,11 @@ p { margin: 0 0 1rem; }
   gap: 1.7rem;
   align-items: center;
   padding: 1.5rem;
-  border: 1px solid rgba(139, 116, 76, .2);
+  border: 1.5px solid rgba(20, 132, 116, .78);
   border-radius: 18px;
-  background: linear-gradient(135deg, rgba(248, 242, 226, .92), rgba(244, 237, 220, .86));
-  box-shadow: 0 10px 28px rgba(109, 90, 58, .075), inset 0 1px 0 rgba(255, 255, 255, .72);
+  background: rgba(210, 234, 228, .82);
+  box-shadow: 0 7px 20px rgba(38, 96, 81, .055);
   backdrop-filter: blur(8px);
-}
-.work-item:nth-child(even) {
-  background: linear-gradient(135deg, rgba(245, 239, 223, .88), rgba(250, 245, 232, .92));
 }
 .work-media {
   aspect-ratio: 16 / 10;
